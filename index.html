@@ -1,0 +1,651 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>André Salmeron Reis — Portfólio</title>
+<meta name="claude:search" content="Portfólio de um arquiteto e urbanista voltado a escritórios de arquitetura, em estilo editorial sóbrio, como uma revista de arquitetura. Traz perfil, trajetória, softwares com níveis, uso de inteligência artificial e projetos de interiores, residenciais e acadêmicos, com renders em página inteira e pranchas técnicas recortadas. Tem um modelo 3D interativo que gira e permite corte horizontal e uma comparação deslizante entre modelo 3D e imagem feita com IA.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet">
+<style>
+/* Editorial sóbrio: branco, pedra clara, tinta quase preta. Uma família, três pesos. As imagens dão a cor. */
+:root{color-scheme:light;--bg:#ffffff;--stone:#f1efea;--ink:#151515;--soft:#76746e;--line:#dcd9d2;--pad:clamp(18px,3.4vw,56px)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.6 "Inter Tight",system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit}
+h1,h2,h3,p{margin:0}
+h2,h3{font-weight:300;letter-spacing:-.02em;line-height:1.08}
+.w{max-width:1480px;margin:0 auto;padding:0 var(--pad)}
+.g{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:clamp(14px,2vw,28px)}
+.lab{font-size:13.5px;color:var(--soft)}
+button{font:inherit;color:inherit}
+:focus-visible{outline:1px solid var(--ink);outline-offset:4px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.top{position:sticky;top:0;z-index:20;background:var(--bg);border-bottom:1px solid transparent;transition:border-color .3s}
+.top.sc{border-bottom-color:var(--line)}
+.top .w{display:flex;align-items:center;justify-content:space-between;gap:24px;height:72px}
+.nm{text-decoration:none;font-size:15px;font-weight:500;letter-spacing:-.01em}
+.nm span{font-weight:400;color:var(--soft)}
+@media(max-width:600px){.nm span{display:none}}
+.nav{display:flex;align-items:center;gap:clamp(18px,2.2vw,34px);font-size:14.5px}
+.nav a{text-decoration:none;color:var(--soft);transition:color .2s}
+.nav a:hover,.nav a.on{color:var(--ink)}
+.mb{display:none;background:none;border:0;font-size:14.5px;min-height:44px;padding:0 4px;cursor:pointer}
+@media(max-width:880px){
+ .mb{display:block}
+ .nav{display:none;position:absolute;top:72px;left:0;right:0;background:var(--bg);flex-direction:column;align-items:stretch;gap:0;padding:4px var(--pad) 18px;border-bottom:1px solid var(--line)}
+ .nav.open{display:flex}
+ .nav a{padding:14px 0;border-top:1px solid var(--line);font-size:17px;color:var(--ink)}
+ }
+</style>
+<header class="top" id="top">
+  <div class="w">
+    <a class="nm" href="#inicio">André Salmeron Reis <span>· Arquiteto e urbanista</span></a>
+    <nav class="nav" id="nav">
+      <a href="#quem">Quem sou eu</a>
+      <a href="#trajetoria">Trajetória</a>
+      <a href="#ferramentas">Softwares</a>
+      <a href="#ia">IA</a>
+      <a href="#projetos">Projetos</a>
+      <a href="#contato">Contato</a>
+    </nav>
+    <button class="mb" id="mb" aria-expanded="false" aria-controls="nav">Menu</button>
+  </div>
+</header>
+
+<style>
+.hero{position:relative}
+.hw{position:absolute;left:var(--pad);right:var(--pad);bottom:clamp(10px,1.6vw,26px);display:flex;justify-content:space-between;align-items:baseline;gap:4vw;margin:0;color:#fff;font-weight:300;font-size:clamp(30px,8.6vw,156px);line-height:.8;letter-spacing:-.055em;text-shadow:0 1px 24px rgba(0,0,0,.18);pointer-events:none;white-space:nowrap}
+
+.hero img{width:100%;height:min(88svh,47.4vw);min-height:300px;object-fit:cover}
+.hcap{display:flex;justify-content:space-between;gap:20px;padding-top:12px;padding-bottom:12px}
+.intro{padding:clamp(56px,8vw,128px) 0 clamp(56px,7vw,104px)}
+.intro .lab{grid-column:1/4;padding-top:.7em}
+.intro h1{grid-column:4/13;font-weight:300;font-size:clamp(30px,3.7vw,56px);line-height:1.12;letter-spacing:-.025em;max-width:20em}
+.facts{grid-column:4/13;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;margin-top:clamp(40px,5vw,72px);padding-top:18px;border-top:1px solid var(--line);font-size:14.5px}
+.facts dt{color:var(--soft);margin-bottom:4px}
+.facts dd{margin:0}
+@media(max-width:880px){.intro .lab,.intro h1,.facts{grid-column:1/-1}.intro .lab{margin-bottom:14px}.facts{grid-template-columns:1fr 1fr}}
+</style>
+<section id="inicio">
+  <div class="hero">
+    <img src="img/capa-escola-pb.webp" alt="Fachada principal da escola em preto e branco: edifício horizontal de dois pavimentos com painel central de brises e jardim na calçada" fetchpriority="high">
+    <p class="hw" aria-label="Portfólio, arq. André Reis"><span>portfólio</span><span>arq. andré reis</span></p>
+  </div>
+  <div class="w hcap lab"><span>Escola João Vitor Valle de Oliveira, fachada principal. Projeto acadêmico, FCT UNESP</span></div>
+</section>
+
+<style>
+.sec{padding:clamp(72px,9vw,140px) 0;border-top:1px solid var(--line)}
+.sec>.w>.g>h2{grid-column:1/4;font-size:clamp(28px,2.6vw,38px);align-self:start;position:sticky;top:100px}
+.body{grid-column:4/13}
+@media(max-width:880px){.sec>.w>.g>h2{grid-column:1/-1;position:static;margin-bottom:32px}.body{grid-column:1/-1}}
+.who{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,5fr);gap:clamp(24px,3.4vw,56px);align-items:start}
+.who figure{margin:0}
+.who img{width:100%;aspect-ratio:4/5;object-fit:cover;filter:grayscale(1) contrast(1.02)}
+.who figcaption{padding-top:10px}
+.who .lede{font-size:clamp(20px,1.7vw,24px);font-weight:300;line-height:1.4;letter-spacing:-.01em;margin-bottom:1.2em}
+.who p+p{margin-top:1em}
+.who .txt p{color:#3a3936}
+.give{margin-top:clamp(56px,6vw,96px)}
+.give h3{font-size:15px;font-weight:400;color:var(--soft);letter-spacing:0;margin-bottom:12px}
+.give ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;column-gap:28px;border-bottom:1px solid var(--line)}
+.give li{padding:12px 0;border-top:1px solid var(--line);font-size:15.5px}
+@media(max-width:700px){.who{grid-template-columns:1fr}.who figure{max-width:340px}.give ul{grid-template-columns:1fr}}
+</style>
+<section class="sec" id="quem">
+  <div class="w"><div class="g">
+    <h2>Quem sou eu</h2>
+    <div class="body">
+      <div class="who">
+        <figure><img src="img/foto.webp" alt="Retrato de André Salmeron Reis"><figcaption class="lab">André Salmeron Reis</figcaption></figure>
+        <div class="txt">
+          <p class="lede">Sou arquiteto júnior, formado em Arquitetura e Urbanismo pela FCT UNESP.</p>
+          <p>Tenho experiência em projeto executivo de interiores e arquitetura, desenho técnico para marmoraria, projetos institucionais, acompanhamento de obra e cronograma de obra.</p>
+        </div>
+      </div>
+      <div class="give">
+        <h3>O que faço</h3>
+        <ul>
+          <li>Projeto executivo de arquitetura e interiores</li>
+          <li>Detalhamento de marcenaria e marmoraria</li>
+          <li>Modelagem BIM no Archicad</li>
+          <li>Compatibilização de elétrica, hidráulica e incêndio</li>
+          <li>Memoriais descritivos e orçamentos</li>
+          <li>Acompanhamento de obra</li>
+          <li>Cronograma de obra no MS Project</li>
+          <li>Imagens em D5 Render, Enscape e IA</li>
+        </ul>
+      </div>
+    </div>
+  </div></div>
+</section>
+
+<style>
+.sub{font-size:15px;font-weight:400;color:var(--soft);letter-spacing:0;margin:0 0 12px}
+.tl+.sub{margin-top:clamp(48px,5vw,72px)}
+.tl{list-style:none;margin:0;padding:0;border-bottom:1px solid var(--line)}
+.tl li{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr) minmax(0,4fr);gap:8px 28px;padding:22px 0;border-top:1px solid var(--line)}
+.tl time{color:var(--soft);font-size:14.5px;font-variant-numeric:tabular-nums}
+.tl h3{font-size:19px;font-weight:400;letter-spacing:-.01em;line-height:1.3}
+.tl h3 span{display:block;color:var(--soft);font-size:14.5px;letter-spacing:0;margin-top:2px}
+.tl p{font-size:15px;color:#3a3936}
+.tl p:empty{display:none}
+@media(max-width:760px){.tl li{grid-template-columns:1fr}}
+</style>
+<section class="sec" id="trajetoria">
+  <div class="w"><div class="g">
+    <h2>Trajetória</h2>
+    <div class="body">
+      <h3 class="sub">Profissional</h3>
+      <ol class="tl">
+        <li><time>2026 – hoje</time><h3>Arquiteto<span>Grupo Cast</span></h3><p>Acompanhamento de obra de acessibilidade em shopping center; cronograma de obra e projeto executivo para a Fundação Bradesco.</p></li>
+        <li><time>jun 2026 – hoje</time><h3>Arquiteto Jr.<span>Escritório de arquitetura e interiores</span></h3><p>Projetos residenciais e de interiores até o executivo, com detalhamento de marcenaria e marmoraria e imagens de apresentação.</p></li>
+        <li><time>mar – jul 2026</time><h3>Projetista<span>Tivoli Distak, marmoraria</span></h3><p>Desenhos técnicos para produção e corte de peças em pedra e apresentação de projetos para clientes.</p></li>
+        <li><time>jun – dez 2025</time><h3>Estágio<span>MVA Arquitetura e Urbanismo</span></h3><p>Modelagem BIM, documentação executiva e acompanhamento de obra em projetos institucionais.</p></li>
+        <li><time>Freelance</time><h3>Desenho técnico e imagens<span>Escritórios parceiros</span></h3><p>Desenhos executivos e imagens de apresentação.</p></li>
+      </ol>
+      <h3 class="sub">Acadêmica</h3>
+      <ol class="tl">
+        <li><time>2024 – 2025</time><h3>Iniciação Científica FAPESP<span>FCT UNESP</span></h3><p>“Projeto, forma e tempo: análise morfológica do distrito de Porto Primavera”. Orientação: Profa. Arlete. Apresentada na Escola da Cidade (2024) e no CICAU (2025).</p></li>
+        <li><time>2021 – 2025</time><h3>Arquitetura e Urbanismo<span>FCT UNESP, Presidente Prudente</span></h3><p></p></li>
+      </ol>
+    </div>
+  </div></div>
+</section>
+
+<style>
+.sw{display:grid;grid-template-columns:1fr 1fr;column-gap:clamp(28px,4vw,64px)}
+.sw div{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr) 2.2em;align-items:center;gap:16px;padding:10px 0;border-top:1px solid var(--line);font-size:15.5px}
+.nm2{display:flex;align-items:center;gap:14px}
+.lg{flex:none;width:38px;height:38px;border-radius:50%;background:var(--stone);display:grid;place-items:center;font-weight:500;font-size:13px;letter-spacing:-.02em;color:var(--ink)}
+.lg img{width:18px;height:18px;opacity:.88}
+.sw div:hover .lg{background:var(--ink);color:#fff}.sw div:hover .lg img{filter:invert(1)}
+.sw i{height:1px;background:var(--line);position:relative}
+.sw i::after{content:"";position:absolute;left:0;top:-1px;height:3px;width:var(--v);background:var(--ink)}
+.sw small{font-size:13.5px;color:var(--soft);text-align:right;font-variant-numeric:tabular-nums}
+.note{margin-top:14px}
+.cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}
+.cols h3{font-size:15px;font-weight:400;color:var(--soft);letter-spacing:0;padding-bottom:12px;border-bottom:1px solid var(--ink);margin-bottom:14px}
+.cols ul{list-style:none;margin:0;padding:0;font-size:15px}
+.cols li{padding:3px 0}
+.ai{background:var(--stone);padding:clamp(72px,9vw,140px) 0}
+.aih{margin-bottom:clamp(32px,4vw,56px);align-items:end}
+.aih h2{grid-column:1/6;font-size:clamp(40px,5vw,76px)}
+.aih p{grid-column:7/13;font-size:clamp(17px,1.35vw,19px);color:#2b2a28}
+.ai .u{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;margin-top:clamp(48px,5vw,80px)}
+.ai .u div{border-top:1px solid var(--ink);padding-top:14px}
+.ai .u b{display:block;font-weight:500;margin-bottom:6px}
+.ai .u p{font-size:14.5px;color:var(--soft)}
+.ba-tabs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(8px,1.4vw,20px);margin-top:clamp(10px,1.4vw,20px)}
+.ba-tabs button{background:none;border:0;padding:0;text-align:left;font-size:14px;color:var(--soft);cursor:pointer}
+.ba-tabs img{width:100%;aspect-ratio:1550/734;object-fit:cover;margin-bottom:8px;opacity:.55;transition:opacity .2s;outline:1px solid transparent;outline-offset:3px}
+.ba-tabs button:hover img{opacity:.85}
+.ba-tabs button[aria-selected=true]{color:var(--ink)}
+.ba-tabs button[aria-selected=true] img{opacity:1;outline-color:var(--ink)}
+.ba{position:relative;aspect-ratio:1550/734;overflow:hidden;user-select:none;touch-action:pan-y;background:#ddd}
+.ba img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.ba .r{clip-path:inset(0 0 0 var(--x,50%))}
+.ba .bar{position:absolute;top:0;bottom:0;left:var(--x,50%);width:1px;background:#fff;pointer-events:none}
+.ba .bar::after{content:"";position:absolute;top:50%;left:50%;width:48px;height:48px;margin:-24px 0 0 -24px;border:1px solid #fff;border-radius:50%;background:rgba(255,255,255,.18);backdrop-filter:blur(4px)}
+.ba input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;margin:0}
+.ba .t{position:absolute;top:14px;font-size:13px;color:#fff;background:rgba(21,21,21,.62);padding:3px 10px;pointer-events:none}
+.ba .l{left:16px}.ba .rt{right:16px}
+.bacap{margin-top:12px}
+.v3h{display:flex;justify-content:space-between;align-items:baseline;gap:8px 24px;flex-wrap:wrap;margin-bottom:14px}
+.v3h h3{font-size:clamp(22px,2vw,30px)}
+.v3h2{margin-top:clamp(48px,5vw,80px)}
+.v3{position:relative;aspect-ratio:16/9;background:#e9e6df;overflow:hidden;touch-action:none}
+.v3 canvas{display:block;width:100%;height:100%;cursor:grab}
+.v3 canvas:active{cursor:grabbing}
+.v3load{position:absolute;inset:0;display:grid;place-content:center;gap:12px;text-align:center;font-size:14px;color:var(--soft)}
+.v3load i{display:block;width:200px;height:2px;background:var(--line)}
+.v3load b{display:block;height:100%;width:0;background:var(--ink)}
+.v3ui{position:absolute;left:12px;right:12px;bottom:12px;display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.v3ui button,.v3ui .cut{background:rgba(255,255,255,.88);backdrop-filter:blur(6px);border:1px solid var(--line);font-size:13.5px;min-height:38px;padding:0 14px;cursor:pointer;display:flex;align-items:center;gap:10px}
+.v3ui button[aria-pressed=false]{color:var(--soft);text-decoration:line-through}
+.v3ui .cut{cursor:default}
+.v3ui input{width:140px;accent-color:var(--ink)}
+@media(max-width:700px){.v3{aspect-ratio:4/5}.v3ui input{width:100px}}
+@media(max-width:880px){.aih h2,.aih p{grid-column:1/-1}.aih p{margin-top:18px}.ba-tabs{grid-template-columns:1fr 1fr}}
+@media(max-width:900px){.sw,.cols,.ai .u{grid-template-columns:1fr}.sw div:first-child{border-top:1px solid var(--line)}}
+</style>
+<section class="sec" id="ferramentas">
+  <div class="w"><div class="g">
+    <h2>Softwares</h2>
+    <div class="body">
+      <div class="sw" id="sw"></div>
+      <p class="lab note">Autoavaliação de 1 a 10. Também uso MS Project, Notion, Twinmotion e ChatGPT.</p>
+
+    </div>
+  </div></div>
+</section>
+
+<section class="sec" id="softskills">
+  <div class="w"><div class="g">
+    <h2>Softskills, idiomas e cursos</h2>
+    <div class="body">
+      <div class="cols">
+        <div><h3>Softskills</h3><ul><li>Aprendo rápido</li><li>Proativo</li><li>Boa comunicação</li><li>Organizado</li><li>Trabalho em equipe</li></ul></div>
+        <div><h3>Idiomas</h3><ul><li>Inglês intermediário, B2 First (Cambridge)</li><li>Espanhol básico</li></ul></div>
+        <div><h3>Cursos</h3><ul><li>Archicad e Twinmotion, Plataforma EIXO</li><li>AutoCAD intermediário ao avançado, Udemy</li><li>SketchUp básico ao intermediário, Udemy</li><li>IA aplicada à organização de tarefas e documentos</li></ul></div>
+      </div>
+    </div>
+  </div></div>
+</section>
+
+<section class="ai" id="ia">
+  <div class="w">
+    <div class="g aih">
+      <h2>Inteligência artificial</h2>
+      <p>Uso IA no fluxo de projeto: imagens de apresentação a partir do modelo 3D, automação de tarefas repetitivas e organização de entregas. Ferramentas: Gemini, Google Flow, ChatGPT e Claude.</p>
+    </div>
+    <div class="v3h"><h3>Modelo 3D · Residência Dijale</h3><p class="lab">Arraste para girar, role para aproximar, clique com o botão direito para mover. Modelado no Archicad.</p></div>
+    <div class="v3" id="v3">
+      <canvas id="v3c" aria-label="Modelo 3D interativo da Residência Dijale"></canvas>
+      <div class="v3load" id="v3load"><span id="v3msg">Carregando modelo 3D…</span><i><b id="v3bar"></b></i></div>
+      <div class="v3ui" id="v3ui" hidden>
+        <label class="cut">Corte horizontal <input type="range" id="v3cut" min="0" max="100" value="100" aria-label="Altura do corte horizontal"></label>
+        <button type="button" data-t="cob" aria-pressed="true">Cobertura</button>
+        <button type="button" data-t="mob" aria-pressed="true">Mobiliário</button>
+        <button type="button" data-t="ext" aria-pressed="true">Terreno</button>
+        <button type="button" id="v3reset">Vista inicial</button>
+      </div>
+    </div>
+    <div class="v3h v3h2"><h3>Do modelo à imagem</h3><p class="lab">As mesmas vistas do modelo, transformadas em imagem de apresentação com IA.</p></div>
+    <div class="ba" id="ba">
+      <img id="ba-m" src="img/dj-fachada-modelo.webp" alt="Captura do modelo 3D sem tratamento">
+      <img id="ba-r" class="r" src="img/dj-fachada-ia.webp" alt="Imagem final gerada com IA a partir da captura do modelo">
+      <span class="t l">Modelo 3D</span><span class="t rt">Imagem com IA</span>
+      <i class="bar" aria-hidden="true"></i>
+      <input type="range" min="0" max="100" value="50" aria-label="Arraste para comparar o modelo 3D com a imagem final">
+    </div>
+    <div class="ba-tabs" role="tablist" aria-label="Ambiente">
+      <button role="tab" aria-selected="true" data-k="fachada"><img src="img/dj-fachada-mini.webp" alt="">Fachada</button>
+      <button role="tab" aria-selected="false" data-k="sacada"><img src="img/dj-sacada-mini.webp" alt="">Sacada</button>
+      <button role="tab" aria-selected="false" data-k="sala"><img src="img/dj-sala-mini.webp" alt="">Sala</button>
+      <button role="tab" aria-selected="false" data-k="gourmet"><img src="img/dj-gourmet-mini.webp" alt="">Área gourmet</button>
+    </div>
+    <p class="lab bacap">Residência Dijale. Arraste a linha para comparar a captura do modelo com a imagem final, no mesmo enquadramento.</p>
+    <div class="u">
+      <div><b>Imagens</b><p>Capturas do modelo em Archicad ou SketchUp transformadas em imagens de apresentação com Gemini e Google Flow, mantendo geometria, materiais e enquadramento.</p></div>
+      <div><b>Automação</b><p>Comando criado no Claude para a Tivoli Distak, que reduziu em 60% o tempo de uma tarefa recorrente.</p></div>
+      <div><b>Organização</b><p>Checklists, cronogramas e fluxos de entrega montados com IA e acompanhados no Notion.</p></div>
+    </div>
+  </div>
+</section>
+
+
+<style>
+.idx{list-style:none;margin:0;padding:0;border-bottom:1px solid var(--line)}
+.idx a{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,4fr) minmax(0,2fr);gap:20px;align-items:baseline;padding:18px 0;border-top:1px solid var(--line);text-decoration:none;transition:padding .25s}
+.idx a:hover{padding-left:10px}
+.idx b{font-weight:300;font-size:clamp(22px,2vw,30px);letter-spacing:-.02em;line-height:1.15}
+.idx span{color:var(--soft);font-size:14.5px}
+.idx span:last-child{text-align:right}
+@media(max-width:700px){.idx a{grid-template-columns:1fr auto}.idx a span:nth-child(2){display:none}}
+
+.pj{padding-top:clamp(88px,10vw,160px)}
+.pj .lead{width:100%;aspect-ratio:16/8;object-fit:cover;cursor:zoom-in}
+.pj .cap{padding-top:10px}
+.ph{margin:clamp(32px,4vw,56px) 0 clamp(40px,5vw,72px)}
+.ph h3{grid-column:1/6;font-size:clamp(32px,3.6vw,54px)}
+.ph h3 small{display:block;font-size:14.5px;font-weight:400;letter-spacing:0;color:var(--soft);margin-top:14px;line-height:1.5}
+.ph .d{grid-column:7/13}
+.ph .d>p{font-size:clamp(17px,1.35vw,19px);line-height:1.55;color:#2b2a28}
+.ph dl{margin:28px 0 0;font-size:14.5px;border-bottom:1px solid var(--line)}
+.ph dl div{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2.6fr);gap:16px;padding:10px 0;border-top:1px solid var(--line)}
+.ph dt{color:var(--soft)}
+.ph dd{margin:0}
+@media(max-width:880px){.ph h3,.ph .d{grid-column:1/-1}.ph .d{margin-top:24px}}
+
+.row{display:grid;grid-template-columns:var(--c);gap:clamp(14px,2vw,28px);margin-top:clamp(14px,2vw,28px);align-items:start}
+.row figure{margin:0}
+.row .im{width:100%;aspect-ratio:var(--a);object-fit:cover;cursor:zoom-in}
+.row .pl{background:var(--stone);aspect-ratio:var(--a);cursor:zoom-in;overflow:hidden}
+.row .pl img{width:100%;height:100%;object-fit:contain;padding:clamp(14px,3.5%,48px);mix-blend-mode:multiply}
+.row figcaption{padding-top:10px}
+@media(max-width:760px){.row{grid-template-columns:1fr}.row .im,.row .pl{aspect-ratio:auto}.row .pl img{height:auto;padding:16px}}
+</style>
+<section class="sec" id="projetos">
+  <div class="w">
+    <div class="g">
+      <h2 style="grid-column:1/4;font-size:clamp(28px,2.6vw,38px)">Projetos</h2>
+      <div class="body">
+        <ol class="idx">
+          <li><a href="#p-dj"><b>Residência Dijale</b><span>Residencial, executivo</span><span>2026</span></a></li>
+          <li><a href="#p-es"><b>Escola João Vitor Valle de Oliveira</b><span>Educacional</span><span>Acadêmico</span></a></li>
+          <li><a href="#p-mo"><b>Residência para o escritório Motirõ</b><span>Imagem e desenho técnico</span><span>Freelance</span></a></li>
+          <li><a href="#p-js"><b>Casa João e Semíramis</b><span>Interiores, executivo</span><span>2026</span></a></li>
+          <li><a href="#p-od"><b>Recepção, Clínica Odontomed</b><span>Reforma comercial</span><span>2026</span></a></li>
+        </ol>
+      </div>
+    </div>
+
+    <article class="pj" id="p-dj">
+      <img class="lead" src="img/dj-fachada.webp" alt="Fachada da residência com pergolados de madeira, varandas e muro de pedra" loading="lazy">
+      <p class="lab cap">Fachada</p>
+      <div class="g ph">
+        <h3>Residência Dijale<small>Residencial · Itacaré, BA · 2026</small></h3>
+        <div class="d">
+          <p>Residência de dois pavimentos em condomínio em Itacaré, com pergolados e guarda-corpos em madeira, paredes de pedra e área gourmet no fundo do lote. Executivo em 15 pranchas.</p>
+          <dl>
+            <div><dt>Etapa</dt><dd>Projeto executivo</dd></div>
+            <div><dt>Autoria</dt><dd>Jovana Andrade e André Reis</dd></div>
+            <div><dt>Meu papel</dt><dd>Modelagem, projeto executivo e imagens</dd></div>
+            <div><dt>Entregas</dt><dd>Localização, plantas, layout, cobertura, cortes, fachadas, detalhamento e imagens</dd></div>
+            <div><dt>Ferramentas</dt><dd>Archicad, Gemini e Google Flow</dd></div>
+          </dl>
+        </div>
+      </div>
+      <div class="row" style="--c:1fr">
+        <figure><div class="pl" style="--a:1.6"><img src="img/dj-d-layout.webp" alt="Plantas de layout do térreo e do pavimento superior" loading="lazy"></div><figcaption class="lab">Plantas de layout, térreo e pavimento superior</figcaption></figure>
+      </div>
+      <div class="row" style="--c:7fr 5fr">
+        <figure><img class="im" style="--a:1.4" src="img/dj-sala.webp" alt="Sala com forro de madeira aparente e cozinha integrada" loading="lazy"><figcaption class="lab">Sala e cozinha</figcaption></figure>
+        <figure><img class="im" style="--a:1" src="img/dj-sacada.webp" alt="Sacada com deck e pergolado de madeira" loading="lazy"><figcaption class="lab">Sacada</figcaption></figure>
+      </div>
+      <div class="row" style="--c:1fr 1fr">
+        <figure><div class="pl" style="--a:.85"><img src="img/dj-d-fachadas.webp" alt="Fachadas norte, oeste e leste" loading="lazy"></div><figcaption class="lab">Fachadas</figcaption></figure>
+        <figure><div class="pl" style="--a:.85"><img src="img/dj-d-cortes.webp" alt="Cortes da residência" loading="lazy"></div><figcaption class="lab">Cortes</figcaption></figure>
+      </div>
+      <div class="row" style="--c:1fr 1fr">
+        <figure><img class="im" style="--a:1.2" src="img/dj-ofuro.webp" alt="Ofurô com deck de madeira e caminho de pedra" loading="lazy"><figcaption class="lab">Ofurô e caminho do jardim</figcaption></figure>
+        <figure><img class="im" style="--a:1.2" src="img/dj-gourmet.webp" alt="Área gourmet com pergolado, mesa e banco de jardim" loading="lazy"><figcaption class="lab">Área gourmet</figcaption></figure>
+      </div>
+      <div class="row" style="--c:1fr">
+        <figure><div class="pl" style="--a:1.6"><img src="img/dj-d-marcenaria.webp" alt="Detalhamento das bancadas, mesa e camas" loading="lazy"></div><figcaption class="lab">Detalhamento de bancadas, mesa e camas</figcaption></figure>
+      </div>
+    </article>
+
+    <article class="pj" id="p-es">
+      <img class="lead" src="img/es-fachada-cor.webp" alt="Fachada principal da escola com painel central de brises de madeira e jardim na calçada" loading="lazy">
+      <p class="lab cap">Fachada principal</p>
+      <div class="g ph">
+        <h3>Escola João Vitor Valle de Oliveira<small>Educacional · projeto acadêmico, FCT UNESP</small></h3>
+        <div class="d">
+          <p>Escola organizada em blocos ligados por pátios e rampas, com volumes envidraçados, brises de madeira, jardineiras e terraço verde.</p>
+          <dl>
+            <div><dt>Autoria</dt><dd>André Salmeron Reis, Edgard Tamotsu Akinaga, Henrique Antônio Galdino Bertacco, Pedro Paglione de Paiva e Vitor Bianchini Borges</dd></div>
+            <div><dt>Entregas</dt><dd>Planta humanizada, elevações e imagens</dd></div>
+            <div><dt>Ferramentas</dt><dd>AutoCAD, Archicad, Enscape, Illustrator e Photoshop</dd></div>
+          </dl>
+        </div>
+      </div>
+      <div class="row" style="--c:1fr">
+        <figure><div class="pl" style="--a:1.33"><img src="img/es-d-planta.webp" alt="Planta humanizada do térreo com quadra, refeitório, salas de aula, pátios e jardins" loading="lazy"></div><figcaption class="lab">Planta humanizada do térreo. Clique para ampliar</figcaption></figure>
+      </div>
+      <div class="row" style="--c:1fr 1fr">
+        <figure><img class="im" style="--a:1.2" src="img/es-entrada.webp" alt="Entrada com escada de madeira e átrio arborizado" loading="lazy"><figcaption class="lab">Entrada e átrio</figcaption></figure>
+        <figure><img class="im" style="--a:1.2" src="img/es-acesso.webp" alt="Rampa e caminho entre os blocos com jardineiras" loading="lazy"><figcaption class="lab">Rampa entre os blocos</figcaption></figure>
+      </div>
+      <div class="row" style="--c:7fr 5fr">
+        <figure><img class="im" style="--a:1.4" src="img/es-patio.webp" alt="Pátio da escola com bloco envidraçado, terraço com pergolado e crianças correndo" loading="lazy"><figcaption class="lab">Pátio e bloco envidraçado</figcaption></figure>
+        <figure><img class="im" style="--a:1" src="img/es-sala.webp" alt="Sala de aula com piso de madeira, mesas redondas e estante" loading="lazy"><figcaption class="lab">Sala de aula</figcaption></figure>
+      </div>
+      <div class="row" style="--c:1fr">
+        <figure><div class="pl" style="--a:2.4"><img src="img/es-elevacao.webp" alt="Elevação norte humanizada da escola" loading="lazy"></div><figcaption class="lab">Elevação norte</figcaption></figure>
+      </div>
+    </article>
+
+    <article class="pj" id="p-mo">
+      <img class="lead" src="img/mo-piscina.webp" alt="Área da piscina com pergolado e caixilhos de vidro" loading="lazy">
+      <p class="lab cap">Pátio e piscina</p>
+      <div class="g ph">
+        <h3>Residência para o escritório Motirõ<small>Residencial · freelance</small></h3>
+        <div class="d">
+          <p>Casa térrea com pátio, piscina e paredes de pedra. Desenvolvi as imagens de apresentação e o desenho técnico: planta técnica e de cobertura, layout com paisagismo, cortes e elevações.</p>
+          <dl>
+            <div><dt>Autoria do projeto</dt><dd>Motirõ, Rauny Matos</dd></div>
+            <div><dt>Meu papel</dt><dd>Renderização e desenho técnico</dd></div>
+            <div><dt>Entregas</dt><dd>Plantas, layout e paisagismo, cortes, elevações e imagens</dd></div>
+            <div><dt>Ferramentas</dt><dd>Archicad e D5 Render</dd></div>
+          </dl>
+        </div>
+      </div>
+      <div class="row" style="--c:1fr 1fr">
+        <figure><img class="im" style="--a:1.2" src="img/mo-fachada.webp" alt="Fachada com garagem e muro de pedra" loading="lazy"><figcaption class="lab">Fachada</figcaption></figure>
+        <figure><img class="im" style="--a:1.2" src="img/mo-jantar.webp" alt="Cozinha e jantar integrados" loading="lazy"><figcaption class="lab">Cozinha e jantar</figcaption></figure>
+      </div>
+      <div class="row" style="--c:5fr 7fr">
+        <figure><div class="pl" style="--a:1"><img src="img/mo-d-layout.webp" alt="Plantas de layout e paisagismo" loading="lazy"></div><figcaption class="lab">Layout e paisagismo</figcaption></figure>
+        <figure><div class="pl" style="--a:1.4"><img src="img/mo-d-plantas.webp" alt="Plantas técnicas e de cobertura" loading="lazy"></div><figcaption class="lab">Planta técnica e de cobertura</figcaption></figure>
+      </div>
+      <div class="row" style="--c:1fr">
+        <figure><div class="pl" style="--a:2.2"><img src="img/mo-d-cortes.webp" alt="Cortes e elevações da residência" loading="lazy"></div><figcaption class="lab">Cortes e elevações</figcaption></figure>
+      </div>
+    </article>
+
+    <article class="pj" id="p-js">
+      <img class="lead" src="img/js-sala.webp" alt="Sala de estar e jantar com forro ripado, marcenaria em madeira clara e mesa redonda" loading="lazy">
+      <p class="lab cap">Sala de estar e jantar</p>
+      <div class="g ph">
+        <h3>Casa João e Semíramis<small>Interiores · Itagibá, BA · 2026</small></h3>
+        <div class="d">
+          <p>Cozinha, sala e área gourmet de uma casa em Itagibá, com madeira natural, palha e pedra. O executivo reúne 32 pranchas: layout, luminotécnico, revestimentos, marcenaria e marmoraria.</p>
+          <dl>
+            <div><dt>Etapa</dt><dd>Anteprojeto ao executivo</dd></div>
+            <div><dt>Autoria</dt><dd>Jovana Andrade e André Reis</dd></div>
+            <div><dt>Meu papel</dt><dd>Concepção, desenhos técnicos e renderização</dd></div>
+            <div><dt>Entregas</dt><dd>32 pranchas e imagens de apresentação</dd></div>
+            <div><dt>Ferramentas</dt><dd>Archicad</dd></div>
+          </dl>
+        </div>
+      </div>
+      <div class="row" style="--c:7fr 5fr">
+        <figure><div class="pl" style="--a:1.4"><img src="img/js-d-sala-planta.webp" alt="Planta executiva da sala com cotas e indicações de marcenaria" loading="lazy"></div><figcaption class="lab">Sala, planta executiva</figcaption></figure>
+        <figure><img class="im" style="--a:1" src="img/js-sofa.webp" alt="Sofá em L sobre deck de madeira" loading="lazy"><figcaption class="lab">Sofá sobre deck elevado</figcaption></figure>
+      </div>
+      <div class="row" style="--c:1fr">
+        <figure><div class="pl" style="--a:2.4"><img src="img/js-d-sofa.webp" alt="Perspectivas isométricas da marcenaria do sofá com cotas" loading="lazy"></div><figcaption class="lab">Sala, detalhamento da marcenaria do sofá</figcaption></figure>
+      </div>
+      <div class="row" style="--c:5fr 7fr">
+        <figure><img class="im" style="--a:1" src="img/js-cozinha.webp" alt="Cozinha com ilha em granito, pendentes pretos e banquetas de palha" loading="lazy"><figcaption class="lab">Cozinha</figcaption></figure>
+        <figure><div class="pl" style="--a:1.4"><img src="img/js-d-cozinha-planta.webp" alt="Planta executiva da cozinha com ilha em granito" loading="lazy"></div><figcaption class="lab">Cozinha, planta executiva</figcaption></figure>
+      </div>
+      <div class="row" style="--c:1fr 1fr">
+        <figure><div class="pl" style="--a:1.2"><img src="img/js-d-cozinha-elev.webp" alt="Elevação da cozinha com armários e geladeira" loading="lazy"></div><figcaption class="lab">Cozinha, elevação da marcenaria</figcaption></figure>
+        <figure><div class="pl" style="--a:1.2"><img src="img/js-d-cozinha-ilha.webp" alt="Elevação da ilha e do forno com gavetas" loading="lazy"></div><figcaption class="lab">Cozinha, elevação da ilha</figcaption></figure>
+      </div>
+      <div class="row" style="--c:1fr">
+        <figure><img class="im" style="--a:2.2" src="img/js-gourmet.webp" alt="Área gourmet com lareira e pergolado de madeira" loading="lazy"><figcaption class="lab">Área gourmet</figcaption></figure>
+      </div>
+    </article>
+
+    <article class="pj" id="p-od">
+      <img class="lead" src="img/od-recepcao.webp" alt="Recepção com painel de madeira em arco, televisor e poltronas terracota" loading="lazy">
+      <p class="lab cap">Recepção e painel em arco</p>
+      <div class="g ph">
+        <h3>Recepção, Clínica Odontomed<small>Reforma comercial · 2026</small></h3>
+        <div class="d">
+          <p>Reforma da recepção de uma clínica odontológica: balcão curvo, painel ripado com nicho iluminado e sala de espera em tons de madeira e terracota.</p>
+          <dl>
+            <div><dt>Etapa</dt><dd>Executivo</dd></div>
+            <div><dt>Autoria</dt><dd>Jovana Andrade e André Reis</dd></div>
+            <div><dt>Meu papel</dt><dd>Concepção, desenhos técnicos e renderização</dd></div>
+            <div><dt>Entregas</dt><dd>Planta técnica, elevações, detalhamento de marcenaria e imagens</dd></div>
+            <div><dt>Ferramentas</dt><dd>Archicad</dd></div>
+          </dl>
+        </div>
+      </div>
+      <div class="row" style="--c:7fr 5fr">
+        <figure><img class="im" style="--a:1.4" src="img/od-espera.webp" alt="Sala de espera e balcão de atendimento" loading="lazy"><figcaption class="lab">Sala de espera e balcão</figcaption></figure>
+        <figure><div class="pl" style="--a:1"><img src="img/od-d-planta.webp" alt="Planta técnica da recepção" loading="lazy"></div><figcaption class="lab">Planta técnica</figcaption></figure>
+      </div>
+      <div class="row" style="--c:1fr 1fr">
+        <figure><div class="pl" style="--a:1.2"><img src="img/od-d-elev.webp" alt="Elevação do painel ripado com nicho e armários" loading="lazy"></div><figcaption class="lab">Elevação do painel</figcaption></figure>
+        <figure><div class="pl" style="--a:1.2"><img src="img/od-d-balcao.webp" alt="Perspectiva isométrica do balcão curvo com ripado e cotas" loading="lazy"></div><figcaption class="lab">Detalhe do balcão</figcaption></figure>
+      </div>
+    </article>
+
+  </div>
+</section>
+
+<style>
+.ct{padding:clamp(80px,10vw,160px) 0 32px;background:var(--stone)}
+.ct h2{grid-column:1/4;font-size:clamp(28px,2.6vw,38px)}
+.ct .body>a{display:inline-block;font-weight:300;font-size:clamp(28px,4.2vw,64px);letter-spacing:-.03em;line-height:1.05;text-decoration:none;border-bottom:1px solid var(--ink);overflow-wrap:anywhere}
+.ct .body>a:hover{color:var(--soft)}
+.ct dl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin:clamp(40px,5vw,72px) 0 0;font-size:15px}
+.ct dl div{border-top:1px solid var(--ink);padding-top:12px}
+.ct dt{color:var(--soft);margin-bottom:4px}
+.ct dd{margin:0;overflow-wrap:anywhere}
+.ct dd a{text-decoration:none}.ct dd a:hover{text-decoration:underline}
+.ft{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-top:clamp(80px,9vw,140px);padding-top:16px;border-top:1px solid var(--line)}
+@media(max-width:880px){.ct h2{grid-column:1/-1;margin-bottom:24px}.ct dl{grid-template-columns:1fr}}
+</style>
+<footer class="ct" id="contato">
+  <div class="w">
+    <div class="g">
+      <h2>Contato</h2>
+      <div class="body">
+        <a href="mailto:arq.andrereis@gmail.com">arq.andrereis@gmail.com</a>
+        <dl>
+          <div><dt>Telefone e WhatsApp</dt><dd>(18) 98156-9247</dd></div>
+          <div><dt>LinkedIn</dt><dd><a href="https://www.linkedin.com/in/arqandrereis" target="_blank" rel="noopener">linkedin.com/in/arqandrereis</a></dd></div>
+          <div><dt>Material completo</dt><dd>Portfólio em PDF e currículo enviados por e-mail</dd></div>
+        </dl>
+      </div>
+    </div>
+    <div class="ft lab"><span>André Salmeron Reis, arquiteto e urbanista. 2026</span></div>
+  </div>
+</footer>
+
+<style>
+.lbx{position:fixed;inset:0;z-index:50;background:rgba(246,245,242,.97);display:none;flex-direction:column;align-items:center;justify-content:center;padding:64px var(--pad) 28px}
+.lbx.on{display:flex}
+.lbx img{max-width:100%;max-height:calc(100svh - 130px);object-fit:contain}
+.lbx p{margin-top:14px}
+.lbx button{position:absolute;top:14px;right:var(--pad);background:none;border:0;font-size:14.5px;min-height:44px;cursor:pointer}
+</style>
+<div class="lbx" id="lbx" role="dialog" aria-modal="true" aria-label="Imagem ampliada"><button id="lbxx">Fechar ✕</button><img id="lbxi" alt=""><p class="lab" id="lbxc"></p></div>
+
+
+<script>
+{
+const $=s=>document.querySelector(s);
+
+// softwares: nome, nível de 1 a 10
+const SW=[['Archicad',9,'archicad'],['AutoCAD',8,'autocad'],['Pacote Office',8,'Of'],['Illustrator',7,'Il'],['Affinity',7,'Af'],['Enscape',6,'En'],['D5 Render',6,'D5'],['QGIS',6,'qgis'],['IA: Gemini e Claude',6,'googlegemini'],['SketchUp',5,'sketchup'],['Revit',5,'autodeskrevit'],['Photoshop',5,'Ps']];
+$('#sw').innerHTML=SW.map(([n,v,k])=>`<div><span class="nm2"><b class="lg">${/^[a-z]/.test(k)?`<img src="img/sw/${k}.svg" alt="">`:k}</b>${n}</span><i style="--v:${v*10}%" role="img" aria-label="Nível ${v} de 10"></i><small>${v}</small></div>`).join('');
+
+// comparação modelo x IA
+const ba=$('#ba'),bm=$('#ba-m'),br=$('#ba-r');
+ba.querySelector('input').addEventListener('input',e=>ba.style.setProperty('--x',e.target.value+'%'));
+document.querySelector('.ba-tabs').addEventListener('click',e=>{
+  const b=e.target.closest('button');if(!b)return;
+  document.querySelectorAll('.ba-tabs button').forEach(x=>x.setAttribute('aria-selected',x===b));
+  bm.src=`img/dj-${b.dataset.k}-modelo.webp`;br.src=`img/dj-${b.dataset.k}-ia.webp`;
+});
+// varredura curta na primeira vez que a comparação aparece
+const bi=ba.querySelector('input');let touched=false;bi.addEventListener('pointerdown',()=>touched=true);
+if(!matchMedia('(prefers-reduced-motion:reduce)').matches){
+  const so=new IntersectionObserver(es=>{if(!es[0].isIntersecting)return;so.disconnect();
+    const t0=performance.now(),D=2600;
+    const step=t=>{if(touched)return;const p=Math.min((t-t0)/D,1);const v=50+38*Math.sin(p*Math.PI*2)*(1-p*.15);ba.style.setProperty('--x',v+'%');bi.value=v;if(p<1)requestAnimationFrame(step);else{ba.style.setProperty('--x','50%');bi.value=50}};
+    requestAnimationFrame(step)},{threshold:.5});
+  so.observe(ba);
+}
+
+// cabeçalho e menu
+const top=$('#top'),nav=$('#nav'),mb=$('#mb');
+addEventListener('scroll',()=>top.classList.toggle('sc',scrollY>8),{passive:true});
+mb.addEventListener('click',()=>{const o=nav.classList.toggle('open');mb.setAttribute('aria-expanded',o);mb.textContent=o?'Fechar':'Menu'});
+nav.addEventListener('click',e=>{if(e.target.closest('a')&&nav.classList.contains('open')){nav.classList.remove('open');mb.setAttribute('aria-expanded',false);mb.textContent='Menu'}});
+const links=[...nav.querySelectorAll('a[href^="#"]')];
+const io=new IntersectionObserver(es=>{for(const en of es)if(en.isIntersecting)links.forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+en.target.id))},{rootMargin:'-45% 0px -50% 0px'});
+document.querySelectorAll('section[id],footer[id]').forEach(s=>io.observe(s));
+
+// ampliar imagens
+const lb=$('#lbx'),li=$('#lbxi'),lc=$('#lbxc');
+document.addEventListener('click',e=>{
+  const t=e.target.closest('.lead,.im,.pl');
+  if(!t)return;
+  const im=t.tagName==='IMG'?t:t.querySelector('img');
+  const fig=t.closest('figure');
+  li.src=im.src;li.alt=im.alt;
+  lc.textContent=fig?fig.querySelector('figcaption').textContent:(t.nextElementSibling?.textContent||im.alt);
+  lb.classList.add('on');$('#lbxx').focus();
+});
+const close=()=>lb.classList.remove('on');
+$('#lbxx').addEventListener('click',close);
+lb.addEventListener('click',e=>{if(e.target===lb)close()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')close()});
+
+}
+</script>
+<script type="importmap">{"imports":{"three":"./js/three.module.min.js","three/addons/":"./js/addons/"}}</script>
+<script type="module">
+import * as THREE from 'three';
+import {GLTFLoader} from 'three/addons/loaders/GLTFLoader.js';
+import {OrbitControls} from 'three/addons/controls/OrbitControls.js';
+const box=document.getElementById('v3'),cv=document.getElementById('v3c'),msg=document.getElementById('v3msg'),bar=document.getElementById('v3bar');
+let started=false;
+const io=new IntersectionObserver(es=>{if(es[0].isIntersecting&&!started){started=true;io.disconnect();start()}},{rootMargin:'400px'});
+io.observe(box);
+function start(){
+  let renderer;
+  try{renderer=new THREE.WebGLRenderer({canvas:cv,antialias:true})}catch(e){msg.textContent='Este navegador não conseguiu abrir o modelo 3D.';return}
+  renderer.setPixelRatio(Math.min(devicePixelRatio,2));renderer.localClippingEnabled=true;
+  renderer.outputColorSpace=THREE.SRGBColorSpace;renderer.toneMapping=THREE.ACESFilmicToneMapping;renderer.toneMappingExposure=1.05;
+  const scene=new THREE.Scene();scene.background=new THREE.Color(0xe9e6df);
+  const cam=new THREE.PerspectiveCamera(35,1,.1,2000);
+  scene.add(new THREE.HemisphereLight(0xffffff,0xb8ad9a,1.6));
+  const sun=new THREE.DirectionalLight(0xfff3e0,2.2);sun.position.set(-30,40,25);scene.add(sun);
+  const fill=new THREE.DirectionalLight(0xdfe8ff,.6);fill.position.set(30,20,-20);scene.add(fill);
+  const ctl=new OrbitControls(cam,cv);ctl.enableDamping=true;ctl.dampingFactor=.08;ctl.maxPolarAngle=Math.PI*.495;ctl.autoRotate=true;ctl.autoRotateSpeed=.6;
+  ctl.addEventListener('start',()=>ctl.autoRotate=false);
+  const clip=new THREE.Plane(new THREE.Vector3(0,-1,0),1e4);
+  const groups={cob:[],mob:[],ext:[]};
+  let home;
+  const onLoad=g=>{
+    const root=g.scene;root.rotation.x=-Math.PI/2;root.scale.setScalar(.001);
+    root.traverse(o=>{
+      if(!o.isMesh)return;
+      const n=(o.name||o.parent?.name||'');
+      const ms=Array.isArray(o.material)?o.material:[o.material];
+      ms.forEach(m=>{m.side=THREE.DoubleSide;m.clippingPlanes=[clip];if('roughness' in m){m.roughness=.85;m.metalness=0}});
+      if(/Cobertura|Forro/.test(n))groups.cob.push(o);
+      else if(/Mobili|Vegetal/.test(n))groups.mob.push(o);
+      else if(/Terreno|PISADAS|PEDRA_NATURAL/.test(n))groups.ext.push(o);
+    });
+    scene.add(root);root.updateMatrixWorld(true);
+    // enquadra pela casa (paredes), não pelo terreno
+    const hb=new THREE.Box3();root.traverse(o=>{if(o.isMesh&&/Parede|Laje|Pilar/.test(o.name))hb.expandByObject(o)});
+    const fb=hb.isEmpty()?new THREE.Box3().setFromObject(root):hb;
+    const c=fb.getCenter(new THREE.Vector3()),sz=fb.getSize(new THREE.Vector3());
+    const all=new THREE.Box3().setFromObject(root);
+    const ymin=fb.min.y,ymax=all.max.y;
+    const r=Math.max(sz.x,sz.z)*1.15;
+    home={t:c.clone(),p:new THREE.Vector3(c.x+r*.95,c.y+r*.62,c.z+r*1.05)};
+    cam.position.copy(home.p);ctl.target.copy(home.t);ctl.minDistance=2;ctl.maxDistance=r*4;ctl.update();
+    const cut=document.getElementById('v3cut');
+    const setCut=()=>{const v=+cut.value/100;clip.constant=v>=.999?1e4:ymin+.2+(ymax-ymin)*v};
+    cut.addEventListener('input',()=>{ctl.autoRotate=false;setCut()});
+    document.querySelectorAll('.v3ui [data-t]').forEach(b=>b.addEventListener('click',()=>{
+      const on=b.getAttribute('aria-pressed')!=='true';b.setAttribute('aria-pressed',on);groups[b.dataset.t].forEach(o=>o.visible=on)}));
+    document.getElementById('v3reset').addEventListener('click',()=>{cam.position.copy(home.p);ctl.target.copy(home.t);cut.value=100;setCut();ctl.update()});
+    document.getElementById('v3load').remove();document.getElementById('v3ui').hidden=false;
+  };
+  bar.style.width='35%';
+  import('./js/dijale-model.js').then(m=>{
+    bar.style.width='80%';msg.textContent='Montando o modelo…';
+    const bin=Uint8Array.from(atob(m.default),c=>c.charCodeAt(0));
+    new GLTFLoader().parse(bin.buffer,'',onLoad,()=>{msg.textContent='Não foi possível carregar o modelo 3D.'});
+  }).catch(()=>{msg.textContent='Não foi possível carregar o modelo 3D.'});
+  const size=()=>{const w=box.clientWidth,h=box.clientHeight;renderer.setSize(w,h,false);cam.aspect=w/h;cam.updateProjectionMatrix()};
+  new ResizeObserver(size).observe(box);size();
+  let vis=true;new IntersectionObserver(es=>vis=es[0].isIntersecting).observe(box);
+  renderer.setAnimationLoop(()=>{if(!vis)return;ctl.update();renderer.render(scene,cam)});
+}
+</script>
+</body>
+</html>
