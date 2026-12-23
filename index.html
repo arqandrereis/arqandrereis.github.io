@@ -347,15 +347,19 @@ button{font:inherit;color:inherit}
         </div>
       </div>
       <div class="row" style="--c:1fr">
+        <figure><div class="pl" style="--a:1.24"><img src="dj-d-planta.webp" alt="Plantas baixas técnicas do térreo e do pavimento superior, com cotas e níveis" loading="lazy"></div><figcaption class="lab">Plantas baixas técnicas, térreo e pavimento superior, com cotas. Clique para ampliar</figcaption></figure>
+      </div>
+      <div class="row" style="--c:1fr">
         <figure><div class="pl" style="--a:1.6"><img src="dj-d-layout.webp" alt="Plantas de layout do térreo e do pavimento superior" loading="lazy"></div><figcaption class="lab">Plantas de layout, térreo e pavimento superior</figcaption></figure>
       </div>
       <div class="row" style="--c:7fr 5fr">
         <figure><img class="im" style="--a:1.4" src="dj-sala.webp" alt="Sala com forro de madeira aparente e cozinha integrada" loading="lazy"><figcaption class="lab">Sala e cozinha</figcaption></figure>
         <figure><img class="im" style="--a:1" src="dj-sacada.webp" alt="Sacada com deck e pergolado de madeira" loading="lazy"><figcaption class="lab">Sacada</figcaption></figure>
       </div>
-      <div class="row" style="--c:1fr 1fr">
-        <figure><div class="pl" style="--a:.85"><img src="dj-d-fachadas.webp" alt="Fachadas norte, oeste e leste" loading="lazy"></div><figcaption class="lab">Fachadas</figcaption></figure>
-        <figure><div class="pl" style="--a:.85"><img src="dj-d-cortes.webp" alt="Cortes da residência" loading="lazy"></div><figcaption class="lab">Cortes</figcaption></figure>
+      <div class="row" style="--c:1fr 1fr 1fr">
+        <figure><div class="pl" style="--a:.78"><img src="dj-d-cortes-ab.webp" alt="Cortes A-A e B-B da residência" loading="lazy"></div><figcaption class="lab">Cortes A-A e B-B</figcaption></figure>
+        <figure><div class="pl" style="--a:.78"><img src="dj-d-cortes.webp" alt="Cortes C-C, D-D, E-E e F-F da residência" loading="lazy"></div><figcaption class="lab">Cortes C-C a F-F</figcaption></figure>
+        <figure><div class="pl" style="--a:.78"><img src="dj-d-fachadas.webp" alt="Fachadas norte, oeste e leste" loading="lazy"></div><figcaption class="lab">Fachadas</figcaption></figure>
       </div>
       <div class="row" style="--c:1fr 1fr">
         <figure><img class="im" style="--a:1.2" src="dj-ofuro.webp" alt="Ofurô com deck de madeira e caminho de pedra" loading="lazy"><figcaption class="lab">Ofurô e caminho do jardim</figcaption></figure>
@@ -397,8 +401,8 @@ button{font:inherit;color:inherit}
     </article>
 
     <article class="pj" id="p-mo">
-      <img class="lead" src="mo-piscina.webp" alt="Área da piscina com pergolado e caixilhos de vidro" loading="lazy">
-      <p class="lab cap">Pátio e piscina</p>
+      <img class="lead" src="mo-fachada.webp" alt="Fachada térrea com garagem coberta, forro de madeira e parede de pedra" loading="lazy">
+      <p class="lab cap">Fachada e garagem</p>
       <div class="g ph">
         <h3>Residência para o escritório Motirõ<small>Residencial · freelance</small></h3>
         <div class="d">
@@ -412,8 +416,11 @@ button{font:inherit;color:inherit}
         </div>
       </div>
       <div class="row" style="--c:1fr 1fr">
-        <figure><img class="im" style="--a:1.2" src="mo-fachada.webp" alt="Fachada com garagem e muro de pedra" loading="lazy"><figcaption class="lab">Fachada</figcaption></figure>
-        <figure><img class="im" style="--a:1.2" src="mo-jantar.webp" alt="Cozinha e jantar integrados" loading="lazy"><figcaption class="lab">Cozinha e jantar</figcaption></figure>
+        <figure><img class="im" style="--a:1.2" src="mo-fundos.webp" alt="Fundos com piscina, deck de madeira e parede de pedra" loading="lazy"><figcaption class="lab">Fundos e piscina</figcaption></figure>
+        <figure><img class="im" style="--a:1.2" src="mo-sala.webp" alt="Sala de estar com sofá em L, mesa de jantar e cozinha integradas" loading="lazy"><figcaption class="lab">Sala, jantar e cozinha</figcaption></figure>
+      </div>
+      <div class="row" style="--c:1fr">
+        <figure><img class="im" style="--a:2.6" src="mo-sala2.webp" alt="Vista geral do espaço integrado com cozinha, jantar, estar e lareira" loading="lazy"><figcaption class="lab">Espaço integrado aberto para o jardim</figcaption></figure>
       </div>
       <div class="row" style="--c:5fr 7fr">
         <figure><div class="pl" style="--a:1"><img src="mo-d-layout.webp" alt="Plantas de layout e paisagismo" loading="lazy"></div><figcaption class="lab">Layout e paisagismo</figcaption></figure>
@@ -582,11 +589,13 @@ document.addEventListener('keydown',e=>{if(e.key==='Escape')close()});
 
 }
 </script>
-<script type="importmap">{"imports":{"three":"./three.module.min.js","three/addons/loaders/GLTFLoader.js":"./GLTFLoader.js","three/addons/controls/OrbitControls.js":"./OrbitControls.js"}}</script>
+<script type="importmap">{"imports":{"three":"./three.module.min.js","three/addons/loaders/GLTFLoader.js":"./GLTFLoader.js","three/addons/controls/OrbitControls.js":"./OrbitControls.js","three/addons/environments/RoomEnvironment.js":"./RoomEnvironment.js","three/addons/libs/meshopt_decoder.module.js":"./meshopt_decoder.module.js"}}</script>
 <script type="module">
 import * as THREE from 'three';
 import {GLTFLoader} from 'three/addons/loaders/GLTFLoader.js';
 import {OrbitControls} from 'three/addons/controls/OrbitControls.js';
+import {RoomEnvironment} from 'three/addons/environments/RoomEnvironment.js';
+import {MeshoptDecoder} from 'three/addons/libs/meshopt_decoder.module.js';
 const box=document.getElementById('v3'),cv=document.getElementById('v3c'),msg=document.getElementById('v3msg'),bar=document.getElementById('v3bar');
 let started=false;
 const io=new IntersectionObserver(es=>{if(es[0].isIntersecting&&!started){started=true;io.disconnect();start()}},{rootMargin:'400px'});
@@ -595,12 +604,31 @@ function start(){
   let renderer;
   try{renderer=new THREE.WebGLRenderer({canvas:cv,antialias:true})}catch(e){msg.textContent='Este navegador não conseguiu abrir o modelo 3D.';return}
   renderer.setPixelRatio(Math.min(devicePixelRatio,2));renderer.localClippingEnabled=true;
-  renderer.outputColorSpace=THREE.SRGBColorSpace;renderer.toneMapping=THREE.ACESFilmicToneMapping;renderer.toneMappingExposure=1.05;
+  renderer.outputColorSpace=THREE.SRGBColorSpace;renderer.toneMapping=THREE.ACESFilmicToneMapping;renderer.toneMappingExposure=.85;
+  renderer.shadowMap.enabled=true;renderer.shadowMap.type=THREE.PCFSoftShadowMap;
   const scene=new THREE.Scene();scene.background=new THREE.Color(0xe9e6df);
   const cam=new THREE.PerspectiveCamera(35,1,.1,2000);
-  scene.add(new THREE.HemisphereLight(0xffffff,0xb8ad9a,1.6));
-  const sun=new THREE.DirectionalLight(0xfff3e0,2.2);sun.position.set(-30,40,25);scene.add(sun);
-  const fill=new THREE.DirectionalLight(0xdfe8ff,.6);fill.position.set(30,20,-20);scene.add(fill);
+  // luz: ambiente difuso + reflexos (environment), céu e sol com sombra suave
+  const pmrem=new THREE.PMREMGenerator(renderer);scene.environment=pmrem.fromScene(new RoomEnvironment(),.04).texture;scene.environmentIntensity=.15;
+  scene.add(new THREE.HemisphereLight(0xdfeaf5,0xa89a82,.42));
+  const sun=new THREE.DirectionalLight(0xfff0dc,3.8);sun.castShadow=true;sun.shadow.mapSize.set(2048,2048);sun.shadow.bias=-.0004;sun.shadow.normalBias=.03;sun.shadow.radius=3;scene.add(sun,sun.target);
+  const aniso=renderer.capabilities.getMaxAnisotropy();
+  const tune=(m)=>{
+    const n=(m.name||'').toUpperCase();
+    if(m.map){m.map.anisotropy=aniso}
+    m.metalness=0;m.roughness=.8;m.envMapIntensity=1;
+    let bump=0;
+    if(/VIDRO|ESPELHO/.test(n)){m.transparent=true;m.opacity=/ESPELHO/.test(n)?.85:.25;m.roughness=.04;m.metalness=.2;m.envMapIntensity=2;m.depthWrite=false}
+    else if(/AÇO|ACO|ALUM|FERRO|CROMADO|INOX|BRONZE|DOURADO|METAL/.test(n)){m.metalness=.75;m.roughness=.35}
+    else if(/MADEIRA|DECK|PINUS|IMBUIA|CEDRO|NOGUEIRA|CURTICA|GARAPEIRA/.test(n)){m.roughness=.68;bump=.7}
+    else if(/PEDRA|CANTARIA|MOLEDO|TIJOLO|BLOCO|TELHA/.test(n)){m.roughness=.92;bump=2}
+    else if(/CONCRETO|CIMENTO|REBOCO|ESTUQUE|ARGAMASSA/.test(n)){m.roughness=.9;bump=.6}
+    else if(/GRAMA|SOLO|TERRA|VEGETA|LEAF|BARK|PEDRISCO/.test(n)){m.roughness=1;bump=1.2}
+    else if(/PORCELANATO|CERÂMICA|CERAMICA|MÁRMORE|MARMORE|LADRILHO|PLACAS|LIVERPOOL/.test(n)){m.roughness=.35;bump=.3}
+    else if(/TECIDO|PALHA/.test(n)){m.roughness=1;bump=.5}
+    if(bump&&m.map){m.bumpMap=m.map;m.bumpScale=bump}
+    m.needsUpdate=true;
+  };
   const ctl=new OrbitControls(cam,cv);ctl.enableDamping=true;ctl.dampingFactor=.08;ctl.maxPolarAngle=Math.PI*.495;ctl.autoRotate=true;ctl.autoRotateSpeed=.6;
   ctl.addEventListener('start',()=>ctl.autoRotate=false);
   const clip=new THREE.Plane(new THREE.Vector3(0,-1,0),1e4);
@@ -612,7 +640,8 @@ function start(){
       if(!o.isMesh)return;
       const n=(o.name||o.parent?.name||'');
       const ms=Array.isArray(o.material)?o.material:[o.material];
-      ms.forEach(m=>{m.side=THREE.DoubleSide;m.clippingPlanes=[clip];if('roughness' in m){m.roughness=.85;m.metalness=0}});
+      ms.forEach(m=>{m.side=THREE.DoubleSide;m.clippingPlanes=[clip];m.clipShadows=true;if(!m.userData.t){m.userData.t=1;tune(m)}});
+      o.castShadow=!/VIDRO/i.test(ms[0].name||'');o.receiveShadow=true;
       if(/Cobertura|Forro/.test(n))groups.cob.push(o);
       else if(/Mobili|Vegetal/.test(n))groups.mob.push(o);
       else if(/Terreno|PISADAS|PEDRA_NATURAL/.test(n))groups.ext.push(o);
@@ -626,6 +655,9 @@ function start(){
     const ymin=fb.min.y,ymax=all.max.y;
     const r=Math.max(sz.x,sz.z)*1.15;
     home={t:c.clone(),p:new THREE.Vector3(c.x+r*.95,c.y+r*.62,c.z+r*1.05)};
+    // sol baixo pela frente-esquerda, sombra cobrindo o lote
+    const R=Math.max(sz.x,sz.z)*1.6;sun.position.set(c.x-R*.4*.64,c.y+R*.7*.64,c.z+R*.64);sun.target.position.copy(c);
+    const sc=sun.shadow.camera;sc.left=-R;sc.right=R;sc.top=R;sc.bottom=-R;sc.near=.1;sc.far=R*4;sc.updateProjectionMatrix();
     cam.position.copy(home.p);ctl.target.copy(home.t);ctl.minDistance=2;ctl.maxDistance=r*4;ctl.update();
     const cut=document.getElementById('v3cut');
     const setCut=()=>{const v=+cut.value/100;clip.constant=v>=.999?1e4:ymin+.2+(ymax-ymin)*v};
@@ -636,10 +668,11 @@ function start(){
     document.getElementById('v3load').remove();document.getElementById('v3ui').hidden=false;
   };
   bar.style.width='35%';
-  import('./dijale-model.js').then(m=>{
+  // decodificador Meshopt usa WebAssembly; se o navegador bloquear, carrega a versão sem essa compressão
+  MeshoptDecoder.ready.then(()=>true,()=>false).then(ok=>import(ok?'./dijale-model.js':'./dijale-model-q.js')).then(m=>{
     bar.style.width='80%';msg.textContent='Montando o modelo…';
     const bin=Uint8Array.from(atob(m.default),c=>c.charCodeAt(0));
-    new GLTFLoader().parse(bin.buffer,'',onLoad,()=>{msg.textContent='Não foi possível carregar o modelo 3D.'});
+    new GLTFLoader().setMeshoptDecoder(MeshoptDecoder).parse(bin.buffer,'',onLoad,()=>{msg.textContent='Não foi possível carregar o modelo 3D.'});
   }).catch(()=>{msg.textContent='Não foi possível carregar o modelo 3D.'});
   const size=()=>{const w=box.clientWidth,h=box.clientHeight;renderer.setSize(w,h,false);cam.aspect=w/h;cam.updateProjectionMatrix()};
   new ResizeObserver(size).observe(box);size();
