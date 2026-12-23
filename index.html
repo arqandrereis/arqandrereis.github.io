@@ -619,7 +619,8 @@ function start(){
     if(m.map){m.map.anisotropy=aniso}
     m.metalness=0;m.roughness=.8;m.envMapIntensity=1;
     let bump=0;
-    if(/VIDRO|ESPELHO/.test(n)){m.transparent=true;m.opacity=/ESPELHO/.test(n)?.85:.25;m.roughness=.04;m.metalness=.2;m.envMapIntensity=2;m.depthWrite=false}
+    if(/TRANSL/.test(n)){m.transparent=true;m.opacity=.55;m.roughness=.05;m.envMapIntensity=1.5;m.depthWrite=false}
+    else if(/VIDRO|ESPELHO/.test(n)){m.transparent=true;m.opacity=/ESPELHO/.test(n)?.85:.25;m.roughness=.04;m.metalness=.2;m.envMapIntensity=2;m.depthWrite=false}
     else if(/AÇO|ACO|ALUM|FERRO|CROMADO|INOX|BRONZE|DOURADO|METAL/.test(n)){m.metalness=.75;m.roughness=.35}
     else if(/MADEIRA|DECK|PINUS|IMBUIA|CEDRO|NOGUEIRA|CURTICA|GARAPEIRA/.test(n)){m.roughness=.68;bump=.7}
     else if(/PEDRA|CANTARIA|MOLEDO|TIJOLO|BLOCO|TELHA/.test(n)){m.roughness=.92;bump=2}
@@ -642,7 +643,7 @@ function start(){
       const n=(o.name||o.parent?.name||'');
       const ms=Array.isArray(o.material)?o.material:[o.material];
       ms.forEach(m=>{m.side=THREE.DoubleSide;m.clippingPlanes=[clip];m.clipShadows=true;if(!m.userData.t){m.userData.t=1;tune(m)}});
-      o.castShadow=!/VIDRO/i.test(ms[0].name||'');o.receiveShadow=true;
+      o.castShadow=!/VIDRO|TRANSL/i.test(ms[0].name||'');o.receiveShadow=true;
       if(/Cobertura|Forro/.test(n))groups.cob.push(o);
       else if(/Mobili|Vegetal/.test(n))groups.mob.push(o);
       else if(/Terreno|PISADAS|PEDRA_NATURAL/.test(n))groups.ext.push(o);
